@@ -1,0 +1,5 @@
+{
+    "excel_path": "./excels",
+    "output_path": "./output",
+    "output_types": ["py", "json"]
+}
